@@ -69,12 +69,12 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>Basic 3D shape drawing. Useful for debugging and whiteboxing</td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/basic-quaternions">Basic Quaternions</a></td>
-        <td>Basic 3D quaternion functions. Useful for managing complex rotations in 3D</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/dotobj">dotobj</a></td>
         <td>.obj loader. Supports out-of-spec vertex colours</td>
+    </tr>
+    <tr>
+        <td><a href="https://github.com/DragoniteSpam/ddd">ddd</a></td>
+        <td>Cross-platform 3D utility functions. <b>Maintained by DragoniteSpam</b></td>
     </tr>
 </table>
 
