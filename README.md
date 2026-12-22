@@ -339,10 +339,6 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>GameMaker libraries made by other people!</td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/CrapPointer">CrapPointer</a></td>
-        <td>Crappy pointers. Maybe you need these but you probably don't</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/Gumshoe">Gumshoe</a></td>
         <td>Cross-platform file finder</td>
     </tr>
