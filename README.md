@@ -94,36 +94,8 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>Branching narrative engine. Loosely based on version 2 of the <a href="https://yarnspinner.dev/">YarnScript language</a></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/buffer-string-ops">Buffer-based string operations</a></td>
-        <td>Faster bulk string deletion/insertion using buffer operations</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/Ngram">Ngram</a></td>
-        <td>Ngram fuzzy string matching</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/Levenshtein">Levenshtein</a></td>
-        <td>Levenshtein fuzzy string matching</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/Ltxt">Ltxt</a></td>
-        <td>Localization experiment. Probably not suitable for serious use</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/Moniker">Moniker</a></td>
         <td>Arbitrary, internationalized player name rendering</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/TextUtils">Text Utilities</a></td>
-        <td>Various language processing tools for Arabic, Thai, Hindi (Devanagari), and Hebrew. Not fully explored</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/LoadOTF">LoadOTF</a></td>
-        <td>.otf file loader. Incomplete</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/LtScribbleToolMSDF">MSDF Tool</a></td>
-        <td>MSDF font tool. Incomplete</td>
     </tr>
 </table>
 
