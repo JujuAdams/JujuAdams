@@ -242,14 +242,6 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>Cross-platform player savedata</td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/Sphinx">Sphinx</a></td>
-        <td>Simple encryption system. Not mega secure but will deter unserious attackers</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/protect-your-savefiles">Protect Your Savefiles</a></td>
-        <td>HMAC-based savefile security. Doesn't encrypt savefiles but does prevent them from being editted</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/Dynamo">Dynamo</a></td>
         <td>Live data updating. Helpful to build system that allow you to edit game parameters whilst the game is running</td>
     </tr>
@@ -260,15 +252,6 @@ GML is something of a quirky language and has led me to evolve particular techni
     <tr>
         <td><a href="https://github.com/JujuAdams/SHA-and-HMAC">SHA and HMAC</a></td>
         <td>SHA and HMAC implementations. Covers SHA-256 and SHA-512</td>
-    </tr>
-</table>
-
-## Networking
-
-<table>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/Postie">Postie</a></td>
-        <td>Ordered, accumulated, and simulated network packets. Very useful for emulating dodgy network connections to stress test multiplayer games</td>
     </tr>
 </table>
 
@@ -316,10 +299,6 @@ GML is something of a quirky language and has led me to evolve particular techni
     <tr>
         <td><a href="https://github.com/JujuAdams/DoLater">DoLater</a></td>
         <td>Better <code>call_later()</code></td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/Promise.gml">Promise.gml</a></td>
-        <td>JS Promises for GameMaker, after work by <a href="https://github.com/YAL-GameMaker/Promise.gml">YellowAfterlife</a></td>
     </tr>
     <tr>
         <td><a href="https://github.com/JujuAdams/Coroutines">Coroutines</a></td>
