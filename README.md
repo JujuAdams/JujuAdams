@@ -78,7 +78,7 @@ GML is something of a quirky language and has led me to evolve particular techni
     </tr>
 </table>
 
-## Text & Localization
+## Text
 
 <table>
     <tr>
