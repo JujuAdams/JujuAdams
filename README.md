@@ -151,10 +151,6 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>Filtered pixel art upscaler. Allows you to scale pixel art by non-integer values without distortion and with minimal blurriness</td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/scalers">Scalers</a></td>
-        <td>Various pixel art scaler shaders. Not general purpose. The shaders are opinionated and look very different to each other</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/DrawSpriteHomographic">Homographic Sprite Drawing</a></td>
         <td>Distortion-free sprite skewing. Solves the texture stretching problems when using skewed two-triangle primitive</td>
     </tr>
