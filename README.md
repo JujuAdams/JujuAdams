@@ -347,15 +347,7 @@ GML is something of a quirky language and has led me to evolve particular techni
         <td>Very basic haptics for mobile devices. Probably obsolete these days</td>
     </tr>
     <tr>
-        <td><a href="https://github.com/JujuAdams/MemTrack">MemTrack</a></td>
-        <td>Memory usage tracking. Records when and where data structures, vertex buffers, surfaces etc. were created and whether they have been destroyed or not</td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/JujuAdams/meditations">A Message from Amalthea</a></td>
         <td>Music toy made for the 2019 Meditations project (9th September). Designed to run in the browser on multiple platforms</td>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JujuAdams/GitHubReleaseNotif">GitHub Release Notifications</a></td>
-        <td>Silly system for checking for repo updates on GitHub</td>
     </tr>
 </table>
